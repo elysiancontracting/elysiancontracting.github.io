@@ -1,0 +1,13 @@
+# Elysian Contracting
+
+> Locally owned Delaware home improvement, residential technology and consulting business operated by Anthony McWhite.
+
+Contact: 302-635-0224; elysian.contracting.de@gmail.com.
+
+## Services
+- [Home services](https://elysiancontracting.github.io/home-services.html): carpentry, flooring, painting, maintenance and project consulting. No licensed home inspection service is represented.
+- [Technology services](https://elysiancontracting.github.io/technology.html): residential Wi-Fi, connected devices and technical consulting.
+- [Homepage and portfolio](https://elysiancontracting.github.io/): business overview and contact information.
+- [Archived project photos](https://beautifulcasa.wordpress.com/photos/): earlier trade work.
+
+Contact the business directly for current availability, scope and pricing.
